@@ -3222,8 +3222,8 @@
       "reason": "remote-temporary-error"
     },
     "2023sv-10": {
-      "status": "retry",
-      "checkedAt": 1797893309433,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072604410,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3235,11 +3235,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 59,
-      "nextRetryAt": 1798066109433,
-      "reason": "remote-temporary-error"
+      "failures": 60,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "2023sv-11": {
       "status": "retry",
@@ -3263,7 +3264,7 @@
     },
     "2023sv-12": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971607061,
+      "checkedAt": 1798072814200,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3278,7 +3279,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -3450,7 +3451,7 @@
     },
     "2023sv-7": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971446750,
+      "checkedAt": 1798072783892,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3465,7 +3466,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 58,
+      "failures": 59,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -3553,7 +3554,7 @@
     },
     "2024sv-11": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973098922,
+      "checkedAt": 1798073885985,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3568,7 +3569,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -3717,7 +3718,7 @@
     },
     "2024sv-5": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971679838,
+      "checkedAt": 1798072836529,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3732,7 +3733,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 61,
+      "failures": 62,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -3758,8 +3759,8 @@
       "reason": "free-sources-exhausted"
     },
     "2024sv-7": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972010939,
+      "status": "retry",
+      "checkedAt": 1798073016976,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3771,16 +3772,15 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 58,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 59,
+      "nextRetryAt": 1798245816976,
+      "reason": "remote-temporary-error"
     },
     "2024sv-8": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971435208,
+      "checkedAt": 1798072775218,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3795,7 +3795,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 60,
+      "failures": 61,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -3822,7 +3822,7 @@
     },
     "30th-c-001": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973446626,
+      "checkedAt": 1798074069886,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3837,7 +3837,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -3884,8 +3884,8 @@
       "reason": "free-sources-exhausted"
     },
     "30th-c-004": {
-      "status": "retry",
-      "checkedAt": 1797891121588,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072239371,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -3897,11 +3897,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 55,
-      "nextRetryAt": 1798063921588,
-      "reason": "remote-temporary-error"
+      "failures": 56,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "30th-c-005": {
       "status": "unavailable-in-checked-sources",
@@ -4356,7 +4357,7 @@
     },
     "30th-c-027": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972558522,
+      "checkedAt": 1798073621667,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -4371,7 +4372,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -5246,7 +5247,7 @@
     },
     "B2a-002": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972168524,
+      "checkedAt": 1798073481652,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5261,7 +5262,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 58,
+      "failures": 59,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -5370,7 +5371,7 @@
     },
     "B2a-008": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973313667,
+      "checkedAt": 1798074053414,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5385,7 +5386,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -5411,7 +5412,7 @@
     },
     "B2a-010": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972863608,
+      "checkedAt": 1798073852055,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5426,7 +5427,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -5575,8 +5576,8 @@
       "reason": "remote-temporary-error"
     },
     "B2a-018": {
-      "status": "retry",
-      "checkedAt": 1797891193699,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072243535,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5588,11 +5589,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 58,
-      "nextRetryAt": 1798063993699,
-      "reason": "remote-temporary-error"
+      "failures": 59,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "B2a-019": {
       "status": "retry",
@@ -5738,7 +5740,7 @@
     },
     "B2a-026": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973481394,
+      "checkedAt": 1798074339754,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5753,7 +5755,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -5779,8 +5781,8 @@
       "reason": "free-sources-exhausted"
     },
     "B2a-028": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972015898,
+      "status": "retry",
+      "checkedAt": 1798073142409,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5792,16 +5794,15 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 58,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 59,
+      "nextRetryAt": 1798245942409,
+      "reason": "remote-temporary-error"
     },
     "B2a-029": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971368420,
+      "status": "retry",
+      "checkedAt": 1798072769708,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5813,12 +5814,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 56,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 57,
+      "nextRetryAt": 1798245569708,
+      "reason": "remote-temporary-error"
     },
     "B2a-030": {
       "status": "retry",
@@ -5863,7 +5863,7 @@
     },
     "B2a-032": {
       "status": "retry",
-      "checkedAt": 1797892316270,
+      "checkedAt": 1798072530515,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5877,8 +5877,8 @@
         "tcgdex-id-exact-set-path",
         "tcgdex-th-exact-set-path"
       ],
-      "failures": 56,
-      "nextRetryAt": 1798065116270,
+      "failures": 57,
+      "nextRetryAt": 1798245330515,
       "reason": "remote-temporary-error"
     },
     "B2a-033": {
@@ -5965,8 +5965,8 @@
       "reason": "remote-temporary-error"
     },
     "B2a-037": {
-      "status": "retry",
-      "checkedAt": 1797893616902,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072688618,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -5978,11 +5978,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 56,
-      "nextRetryAt": 1798066416903,
-      "reason": "remote-temporary-error"
+      "failures": 57,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "B2a-038": {
       "status": "retry",
@@ -6006,7 +6007,7 @@
     },
     "B2a-039": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971450821,
+      "checkedAt": 1798072790278,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6021,7 +6022,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 58,
+      "failures": 59,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -6047,8 +6048,8 @@
       "reason": "free-sources-exhausted"
     },
     "B2a-041": {
-      "status": "retry",
-      "checkedAt": 1797893540209,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072624297,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6060,11 +6061,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 59,
-      "nextRetryAt": 1798066340209,
-      "reason": "remote-temporary-error"
+      "failures": 60,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "B2a-042": {
       "status": "retry",
@@ -6108,8 +6110,8 @@
       "reason": "free-sources-exhausted"
     },
     "B2a-044": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973838733,
+      "status": "retry",
+      "checkedAt": 1798074581484,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6121,12 +6123,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 55,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 56,
+      "nextRetryAt": 1798247381484,
+      "reason": "remote-temporary-error"
     },
     "B2a-045": {
       "status": "retry",
@@ -6289,8 +6290,8 @@
       "reason": "legacy-quota-exhausted"
     },
     "B2a-053": {
-      "status": "retry",
-      "checkedAt": 1797892598296,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072535565,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6302,11 +6303,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 56,
-      "nextRetryAt": 1798065398296,
-      "reason": "remote-temporary-error"
+      "failures": 57,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "B2a-054": {
       "status": "unavailable-in-checked-sources",
@@ -6391,8 +6393,8 @@
       "reason": "legacy-quota-exhausted"
     },
     "B2a-058": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797974188739,
+      "status": "retry",
+      "checkedAt": 1798074946410,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6404,12 +6406,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 58,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 59,
+      "nextRetryAt": 1798247746410,
+      "reason": "remote-temporary-error"
     },
     "B2a-059": {
       "status": "unavailable-in-checked-sources",
@@ -6454,7 +6455,7 @@
     },
     "B2a-061": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972000081,
+      "checkedAt": 1798072882182,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6469,13 +6470,13 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 55,
+      "failures": 56,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "B2a-062": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972371828,
+      "checkedAt": 1798073556926,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6490,7 +6491,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 58,
+      "failures": 59,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -6515,8 +6516,8 @@
       "reason": "remote-temporary-error"
     },
     "B2a-064": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973806347,
+      "status": "retry",
+      "checkedAt": 1798074428512,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6528,12 +6529,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 58,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 59,
+      "nextRetryAt": 1798247228512,
+      "reason": "remote-temporary-error"
     },
     "B2a-065": {
       "status": "unavailable-in-checked-sources",
@@ -6640,8 +6640,8 @@
       "reason": "free-sources-exhausted"
     },
     "B2a-070": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972026867,
+      "status": "retry",
+      "checkedAt": 1798073274878,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6653,12 +6653,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 60,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 61,
+      "nextRetryAt": 1798246074878,
+      "reason": "remote-temporary-error"
     },
     "B2a-071": {
       "status": "retry",
@@ -6682,7 +6681,7 @@
     },
     "B2a-072": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971931764,
+      "checkedAt": 1798072865143,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6697,7 +6696,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -6784,7 +6783,7 @@
     },
     "B2a-077": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973472625,
+      "checkedAt": 1798074334650,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6799,7 +6798,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -6826,7 +6825,7 @@
     },
     "B2a-079": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972857332,
+      "checkedAt": 1798073785128,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6841,7 +6840,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 58,
+      "failures": 59,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -6887,8 +6886,8 @@
       "reason": "free-sources-exhausted"
     },
     "B2a-082": {
-      "status": "retry",
-      "checkedAt": 1797891596372,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072433869,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -6900,11 +6899,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 55,
-      "nextRetryAt": 1798064396372,
-      "reason": "remote-temporary-error"
+      "failures": 56,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "B2a-083": {
       "status": "unavailable-in-checked-sources",
@@ -7051,7 +7051,7 @@
     },
     "B2a-090": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797974192778,
+      "checkedAt": 1798075011629,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7066,7 +7066,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -7114,7 +7114,7 @@
     },
     "B2a-093": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972655152,
+      "checkedAt": 1798073770101,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7129,13 +7129,13 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "B2a-094": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973485580,
+      "checkedAt": 1798074354056,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7150,7 +7150,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 59,
+      "failures": 60,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -7379,8 +7379,8 @@
       "reason": "free-sources-exhausted"
     },
     "B2a-106": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973834686,
+      "status": "retry",
+      "checkedAt": 1798074571793,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7392,12 +7392,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 56,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 57,
+      "nextRetryAt": 1798247371793,
+      "reason": "remote-temporary-error"
     },
     "B2a-107": {
       "status": "unavailable-in-checked-sources",
@@ -7667,7 +7666,28 @@
     },
     "B2a-120": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972160405,
+      "checkedAt": 1798073289107,
+      "sourcesTried": [
+        "tcgdex-fr-exact-set-path",
+        "tcgdex-en-exact-set-path",
+        "tcgdex-de-exact-set-path",
+        "tcgdex-es-exact-set-path",
+        "tcgdex-it-exact-set-path",
+        "tcgdex-pt-exact-set-path",
+        "tcgdex-pt-br-exact-set-path",
+        "tcgdex-ja-exact-set-path",
+        "tcgdex-zh-tw-exact-set-path",
+        "tcgdex-id-exact-set-path",
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
+      ],
+      "failures": 58,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
+    },
+    "B2a-121": {
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072820989,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7683,27 +7703,6 @@
         "legacy-strict-match"
       ],
       "failures": 57,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
-    },
-    "B2a-121": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971671309,
-      "sourcesTried": [
-        "tcgdex-fr-exact-set-path",
-        "tcgdex-en-exact-set-path",
-        "tcgdex-de-exact-set-path",
-        "tcgdex-es-exact-set-path",
-        "tcgdex-it-exact-set-path",
-        "tcgdex-pt-exact-set-path",
-        "tcgdex-pt-br-exact-set-path",
-        "tcgdex-ja-exact-set-path",
-        "tcgdex-zh-tw-exact-set-path",
-        "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
-      ],
-      "failures": 56,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -7728,8 +7727,8 @@
       "reason": "remote-temporary-error"
     },
     "B2a-123": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973237881,
+      "status": "retry",
+      "checkedAt": 1798074011029,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7741,12 +7740,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 56,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 57,
+      "nextRetryAt": 1798246811029,
+      "reason": "remote-temporary-error"
     },
     "B2a-124": {
       "status": "retry",
@@ -7810,7 +7808,7 @@
     },
     "B2a-127": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973940826,
+      "checkedAt": 1798074733478,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7825,7 +7823,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -7871,7 +7869,7 @@
     },
     "B2a-130": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973468537,
+      "checkedAt": 1798074209911,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7886,7 +7884,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -7917,8 +7915,8 @@
       "checkedAt": 1790324271666
     },
     "cel25cc-CC001": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971290101,
+      "status": "retry",
+      "checkedAt": 1798072697641,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7930,12 +7928,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 57,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 58,
+      "nextRetryAt": 1798245497641,
+      "reason": "remote-temporary-error"
     },
     "cel25cc-CC002": {
       "status": "retry",
@@ -7959,7 +7956,7 @@
     },
     "cel25cc-CC003": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973825524,
+      "checkedAt": 1798074562868,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -7974,7 +7971,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 55,
+      "failures": 56,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -8326,8 +8323,8 @@
       "reason": "free-sources-exhausted"
     },
     "cel25cc-CC021": {
-      "status": "retry",
-      "checkedAt": 1797891318960,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072308974,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -8339,11 +8336,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 59,
-      "nextRetryAt": 1798064118960,
-      "reason": "remote-temporary-error"
+      "failures": 60,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "cel25cc-CC022": {
       "status": "retry",
@@ -8533,7 +8531,7 @@
     },
     "exu-A": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972884467,
+      "checkedAt": 1798073869625,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -8548,7 +8546,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -8595,8 +8593,8 @@
       "reason": "free-sources-exhausted"
     },
     "exu-D": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973854734,
+      "status": "retry",
+      "checkedAt": 1798074646561,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -8608,12 +8606,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 56,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 57,
+      "nextRetryAt": 1798247446561,
+      "reason": "remote-temporary-error"
     },
     "exu-E": {
       "status": "unavailable-in-checked-sources",
@@ -8759,8 +8756,8 @@
       "reason": "free-sources-exhausted"
     },
     "exu-L": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973461221,
+      "status": "retry",
+      "checkedAt": 1798074204449,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -8772,12 +8769,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 58,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 59,
+      "nextRetryAt": 1798247004449,
+      "reason": "remote-temporary-error"
     },
     "exu-M": {
       "status": "retry",
@@ -8863,7 +8859,7 @@
     },
     "exu-Q": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972878682,
+      "checkedAt": 1798073863567,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -8878,13 +8874,13 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "exu-R": {
-      "status": "retry",
-      "checkedAt": 1797893185815,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072540003,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -8896,11 +8892,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 58,
-      "nextRetryAt": 1798065985815,
-      "reason": "remote-temporary-error"
+      "failures": 59,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "exu-S": {
       "status": "unavailable-in-checked-sources",
@@ -8946,7 +8943,7 @@
     },
     "exu-U": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972640298,
+      "checkedAt": 1798073688468,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -8961,7 +8958,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 54,
+      "failures": 55,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -8986,8 +8983,8 @@
       "reason": "remote-temporary-error"
     },
     "exu-W": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973810435,
+      "status": "retry",
+      "checkedAt": 1798074496213,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -8999,16 +8996,15 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 56,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 57,
+      "nextRetryAt": 1798247296213,
+      "reason": "remote-temporary-error"
     },
     "exu-X": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973967299,
+      "checkedAt": 1798074810850,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -9023,7 +9019,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -9873,7 +9869,7 @@
     },
     "mep-084": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973309619,
+      "checkedAt": 1798074018314,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -9888,7 +9884,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 58,
+      "failures": 59,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -12016,8 +12012,8 @@
       "reason": "free-sources-exhausted"
     },
     "sve-004": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973453778,
+      "status": "retry",
+      "checkedAt": 1798074079067,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12029,12 +12025,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 59,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 60,
+      "nextRetryAt": 1798246879067,
+      "reason": "remote-temporary-error"
     },
     "sve-005": {
       "status": "unavailable-in-checked-sources",
@@ -12078,8 +12073,28 @@
       "reason": "remote-temporary-error"
     },
     "sve-007": {
+      "status": "retry",
+      "checkedAt": 1798073356180,
+      "sourcesTried": [
+        "tcgdex-fr-exact-set-path",
+        "tcgdex-en-exact-set-path",
+        "tcgdex-de-exact-set-path",
+        "tcgdex-es-exact-set-path",
+        "tcgdex-it-exact-set-path",
+        "tcgdex-pt-exact-set-path",
+        "tcgdex-pt-br-exact-set-path",
+        "tcgdex-ja-exact-set-path",
+        "tcgdex-zh-tw-exact-set-path",
+        "tcgdex-id-exact-set-path",
+        "tcgdex-th-exact-set-path"
+      ],
+      "failures": 56,
+      "nextRetryAt": 1798246156180,
+      "reason": "remote-temporary-error"
+    },
+    "sve-008": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972164483,
+      "checkedAt": 1798072510216,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12097,26 +12112,6 @@
       "failures": 55,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
-    },
-    "sve-008": {
-      "status": "retry",
-      "checkedAt": 1797891963517,
-      "sourcesTried": [
-        "tcgdex-fr-exact-set-path",
-        "tcgdex-en-exact-set-path",
-        "tcgdex-de-exact-set-path",
-        "tcgdex-es-exact-set-path",
-        "tcgdex-it-exact-set-path",
-        "tcgdex-pt-exact-set-path",
-        "tcgdex-pt-br-exact-set-path",
-        "tcgdex-ja-exact-set-path",
-        "tcgdex-zh-tw-exact-set-path",
-        "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
-      ],
-      "failures": 54,
-      "nextRetryAt": 1798064763517,
-      "reason": "remote-temporary-error"
     },
     "sve-009": {
       "status": "retry",
@@ -12324,7 +12319,7 @@
     },
     "sve-019": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971463237,
+      "checkedAt": 1798072804945,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12339,7 +12334,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -12365,7 +12360,7 @@
     },
     "sve-021": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972659315,
+      "checkedAt": 1798073774634,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12380,13 +12375,13 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 60,
+      "failures": 61,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "sve-022": {
       "status": "retry",
-      "checkedAt": 1797891947143,
+      "checkedAt": 1798072505125,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12400,13 +12395,13 @@
         "tcgdex-id-exact-set-path",
         "tcgdex-th-exact-set-path"
       ],
-      "failures": 54,
-      "nextRetryAt": 1798064747143,
+      "failures": 55,
+      "nextRetryAt": 1798245305125,
       "reason": "remote-temporary-error"
     },
     "sve-023": {
-      "status": "retry",
-      "checkedAt": 1797893462921,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072617919,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12418,11 +12413,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 57,
-      "nextRetryAt": 1798066262921,
-      "reason": "remote-temporary-error"
+      "failures": 58,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "sve-024": {
       "status": "unavailable-in-checked-sources",
@@ -12447,7 +12443,7 @@
     },
     "svp-175": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971995968,
+      "checkedAt": 1798072875366,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12462,7 +12458,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 54,
+      "failures": 55,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -12568,7 +12564,7 @@
     },
     "svp-208": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972031040,
+      "checkedAt": 1798073282841,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12583,7 +12579,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -12727,8 +12723,8 @@
       "reason": "legacy-quota-exhausted"
     },
     "svp-221": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973930195,
+      "status": "retry",
+      "checkedAt": 1798074721685,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -12740,12 +12736,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 54,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 55,
+      "nextRetryAt": 1798247521685,
+      "reason": "remote-temporary-error"
     },
     "svp-222": {
       "status": "retry",
@@ -15173,7 +15168,7 @@
     },
     "tk-dp-l-1": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973951244,
+      "checkedAt": 1798074806364,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15188,7 +15183,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 55,
+      "failures": 56,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -15213,8 +15208,8 @@
       "reason": "legacy-quota-exhausted"
     },
     "tk-dp-l-11": {
-      "status": "retry",
-      "checkedAt": 1797891637510,
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798072438299,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15226,11 +15221,12 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
       ],
-      "failures": 56,
-      "nextRetryAt": 1798064437510,
-      "reason": "remote-temporary-error"
+      "failures": 57,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
     },
     "tk-dp-l-2": {
       "status": "retry",
@@ -15253,28 +15249,8 @@
       "reason": "remote-temporary-error"
     },
     "tk-dp-l-3": {
-      "status": "retry",
-      "checkedAt": 1797893386594,
-      "sourcesTried": [
-        "tcgdex-fr-exact-set-path",
-        "tcgdex-en-exact-set-path",
-        "tcgdex-de-exact-set-path",
-        "tcgdex-es-exact-set-path",
-        "tcgdex-it-exact-set-path",
-        "tcgdex-pt-exact-set-path",
-        "tcgdex-pt-br-exact-set-path",
-        "tcgdex-ja-exact-set-path",
-        "tcgdex-zh-tw-exact-set-path",
-        "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
-      ],
-      "failures": 54,
-      "nextRetryAt": 1798066186594,
-      "reason": "remote-temporary-error"
-    },
-    "tk-dp-l-4": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972022135,
+      "checkedAt": 1798072613524,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15290,6 +15266,27 @@
         "legacy-strict-match"
       ],
       "failures": 55,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
+    },
+    "tk-dp-l-4": {
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798073207618,
+      "sourcesTried": [
+        "tcgdex-fr-exact-set-path",
+        "tcgdex-en-exact-set-path",
+        "tcgdex-de-exact-set-path",
+        "tcgdex-es-exact-set-path",
+        "tcgdex-it-exact-set-path",
+        "tcgdex-pt-exact-set-path",
+        "tcgdex-pt-br-exact-set-path",
+        "tcgdex-ja-exact-set-path",
+        "tcgdex-zh-tw-exact-set-path",
+        "tcgdex-id-exact-set-path",
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
+      ],
+      "failures": 56,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -15398,7 +15395,7 @@
     },
     "tk-dp-m-1": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797974107618,
+      "checkedAt": 1798074879565,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15413,7 +15410,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 55,
+      "failures": 56,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -15438,8 +15435,8 @@
       "reason": "remote-temporary-error"
     },
     "tk-dp-m-11": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797974199142,
+      "status": "retry",
+      "checkedAt": 1798075078494,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15451,12 +15448,11 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 55,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 56,
+      "nextRetryAt": 1798247878494,
+      "reason": "remote-temporary-error"
     },
     "tk-dp-m-12": {
       "status": "unavailable-in-checked-sources",
@@ -15521,7 +15517,7 @@
     },
     "tk-dp-m-4": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972872309,
+      "checkedAt": 1798073857102,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15536,7 +15532,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 54,
+      "failures": 55,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -15562,8 +15558,8 @@
       "reason": "free-sources-exhausted"
     },
     "tk-dp-m-6": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972651064,
+      "status": "retry",
+      "checkedAt": 1798073701884,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15575,16 +15571,15 @@
         "tcgdex-ja-exact-set-path",
         "tcgdex-zh-tw-exact-set-path",
         "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
+        "tcgdex-th-exact-set-path"
       ],
-      "failures": 56,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
+      "failures": 57,
+      "nextRetryAt": 1798246501884,
+      "reason": "remote-temporary-error"
     },
     "tk-dp-m-7": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973819257,
+      "checkedAt": 1798074557343,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15599,13 +15594,13 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 53,
+      "failures": 54,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "tk-dp-m-8": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973921202,
+      "checkedAt": 1798074654430,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15620,7 +15615,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -15931,7 +15926,7 @@
     },
     "tk-hs-g-12": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972365349,
+      "checkedAt": 1798073490301,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15946,13 +15941,33 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "tk-hs-g-13": {
+      "status": "retry",
+      "checkedAt": 1798072949125,
+      "sourcesTried": [
+        "tcgdex-fr-exact-set-path",
+        "tcgdex-en-exact-set-path",
+        "tcgdex-de-exact-set-path",
+        "tcgdex-es-exact-set-path",
+        "tcgdex-it-exact-set-path",
+        "tcgdex-pt-exact-set-path",
+        "tcgdex-pt-br-exact-set-path",
+        "tcgdex-ja-exact-set-path",
+        "tcgdex-zh-tw-exact-set-path",
+        "tcgdex-id-exact-set-path",
+        "tcgdex-th-exact-set-path"
+      ],
+      "failures": 58,
+      "nextRetryAt": 1798245749125,
+      "reason": "remote-temporary-error"
+    },
+    "tk-hs-g-14": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972006442,
+      "checkedAt": 1798073779443,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -15968,33 +15983,12 @@
         "legacy-strict-match"
       ],
       "failures": 57,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
-    },
-    "tk-hs-g-14": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972725721,
-      "sourcesTried": [
-        "tcgdex-fr-exact-set-path",
-        "tcgdex-en-exact-set-path",
-        "tcgdex-de-exact-set-path",
-        "tcgdex-es-exact-set-path",
-        "tcgdex-it-exact-set-path",
-        "tcgdex-pt-exact-set-path",
-        "tcgdex-pt-br-exact-set-path",
-        "tcgdex-ja-exact-set-path",
-        "tcgdex-zh-tw-exact-set-path",
-        "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
-      ],
-      "failures": 56,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "tk-hs-g-15": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972647030,
+      "checkedAt": 1798073692937,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -16009,13 +16003,13 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "tk-hs-g-16": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971458967,
+      "checkedAt": 1798072799907,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -16030,13 +16024,13 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
     "tk-hs-g-17": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971364348,
+      "checkedAt": 1798072702684,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -16051,7 +16045,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 57,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -16180,7 +16174,7 @@
     },
     "tk-hs-g-23": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973936505,
+      "checkedAt": 1798074726831,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -16195,7 +16189,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 52,
+      "failures": 53,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -16323,7 +16317,7 @@
     },
     "tk-hs-g-3": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971675427,
+      "checkedAt": 1798072827397,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -16338,7 +16332,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 56,
+      "failures": 57,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -16571,7 +16565,7 @@
     },
     "tk-hs-r-13": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973032354,
+      "checkedAt": 1798073878072,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -16586,7 +16580,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 55,
+      "failures": 56,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -16715,8 +16709,28 @@
       "reason": "free-sources-exhausted"
     },
     "tk-hs-r-2": {
+      "status": "retry",
+      "checkedAt": 1798074062643,
+      "sourcesTried": [
+        "tcgdex-fr-exact-set-path",
+        "tcgdex-en-exact-set-path",
+        "tcgdex-de-exact-set-path",
+        "tcgdex-es-exact-set-path",
+        "tcgdex-it-exact-set-path",
+        "tcgdex-pt-exact-set-path",
+        "tcgdex-pt-br-exact-set-path",
+        "tcgdex-ja-exact-set-path",
+        "tcgdex-zh-tw-exact-set-path",
+        "tcgdex-id-exact-set-path",
+        "tcgdex-th-exact-set-path"
+      ],
+      "failures": 55,
+      "nextRetryAt": 1798246862643,
+      "reason": "remote-temporary-error"
+    },
+    "tk-hs-r-20": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973319923,
+      "checkedAt": 1798072521137,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -16731,29 +16745,9 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 54,
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
-    },
-    "tk-hs-r-20": {
-      "status": "retry",
-      "checkedAt": 1797892040391,
-      "sourcesTried": [
-        "tcgdex-fr-exact-set-path",
-        "tcgdex-en-exact-set-path",
-        "tcgdex-de-exact-set-path",
-        "tcgdex-es-exact-set-path",
-        "tcgdex-it-exact-set-path",
-        "tcgdex-pt-exact-set-path",
-        "tcgdex-pt-br-exact-set-path",
-        "tcgdex-ja-exact-set-path",
-        "tcgdex-zh-tw-exact-set-path",
-        "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path"
-      ],
-      "failures": 57,
-      "nextRetryAt": 1798064840391,
-      "reason": "remote-temporary-error"
     },
     "tk-hs-r-21": {
       "status": "retry",
@@ -16798,28 +16792,7 @@
     },
     "tk-hs-r-23": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971454902,
-      "sourcesTried": [
-        "tcgdex-fr-exact-set-path",
-        "tcgdex-en-exact-set-path",
-        "tcgdex-de-exact-set-path",
-        "tcgdex-es-exact-set-path",
-        "tcgdex-it-exact-set-path",
-        "tcgdex-pt-exact-set-path",
-        "tcgdex-pt-br-exact-set-path",
-        "tcgdex-ja-exact-set-path",
-        "tcgdex-zh-tw-exact-set-path",
-        "tcgdex-id-exact-set-path",
-        "tcgdex-th-exact-set-path",
-        "legacy-strict-match"
-      ],
-      "failures": 56,
-      "nextRetryAt": null,
-      "reason": "free-sources-exhausted"
-    },
-    "tk-hs-r-24": {
-      "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797974038418,
+      "checkedAt": 1798072794598,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -16835,6 +16808,27 @@
         "legacy-strict-match"
       ],
       "failures": 57,
+      "nextRetryAt": null,
+      "reason": "free-sources-exhausted"
+    },
+    "tk-hs-r-24": {
+      "status": "unavailable-in-checked-sources",
+      "checkedAt": 1798074815117,
+      "sourcesTried": [
+        "tcgdex-fr-exact-set-path",
+        "tcgdex-en-exact-set-path",
+        "tcgdex-de-exact-set-path",
+        "tcgdex-es-exact-set-path",
+        "tcgdex-it-exact-set-path",
+        "tcgdex-pt-exact-set-path",
+        "tcgdex-pt-br-exact-set-path",
+        "tcgdex-ja-exact-set-path",
+        "tcgdex-zh-tw-exact-set-path",
+        "tcgdex-id-exact-set-path",
+        "tcgdex-th-exact-set-path",
+        "legacy-strict-match"
+      ],
+      "failures": 58,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -19813,7 +19807,7 @@
     },
     "mee-012": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973944952,
+      "checkedAt": 1798074739894,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -19828,7 +19822,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 26,
+      "failures": 27,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -19935,7 +19929,7 @@
     },
     "mep-090": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973028197,
+      "checkedAt": 1798073873814,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -19950,7 +19944,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 26,
+      "failures": 27,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -20080,7 +20074,7 @@
     },
     "mep-098": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797971440334,
+      "checkedAt": 1798072779437,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -20095,7 +20089,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 26,
+      "failures": 27,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -20163,7 +20157,7 @@
     },
     "mep-102": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797972299619,
+      "checkedAt": 1798073486128,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -20178,7 +20172,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 26,
+      "failures": 27,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -20347,7 +20341,7 @@
     },
     "mep-111": {
       "status": "unavailable-in-checked-sources",
-      "checkedAt": 1797973800056,
+      "checkedAt": 1798074419037,
       "sourcesTried": [
         "tcgdex-fr-exact-set-path",
         "tcgdex-en-exact-set-path",
@@ -20362,7 +20356,7 @@
         "tcgdex-th-exact-set-path",
         "legacy-strict-match"
       ],
-      "failures": 14,
+      "failures": 15,
       "nextRetryAt": null,
       "reason": "free-sources-exhausted"
     },
@@ -20488,5 +20482,5 @@
       "reason": "legacy-quota-exhausted"
     }
   },
-  "updatedAt": "2026-12-23T20:55:11.511Z"
+  "updatedAt": "2026-12-24T01:17:58.534Z"
 }
